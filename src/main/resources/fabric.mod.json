@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "numericping",
+  "version": "${version}",
+  "name": "Numeric Ping",
+  "description": "Replaces tab-list connection bars with server-reported ping in milliseconds.",
+  "authors": [
+    "Floyd79"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "mixins": [
+    "numericping.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25"
+  }
+}

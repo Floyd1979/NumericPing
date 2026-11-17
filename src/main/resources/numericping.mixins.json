@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "dev.floyd79.numericping.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "PlayerTabOverlayMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
