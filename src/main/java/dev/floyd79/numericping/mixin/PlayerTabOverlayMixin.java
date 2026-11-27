@@ -15,7 +15,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 public abstract class PlayerTabOverlayMixin {
     @ModifyConstant(method = "extractRenderState", constant = @Constant(intValue = 13))
     private int numericping$reserveSpace(int original) {
-        return 90;
+        return 45;
     }
 
     @Inject(method = "extractPingIcon", at = @At("HEAD"), cancellable = true)
